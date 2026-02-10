@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "title": "Practica 2.2",
+      "description": "tarea de matematicas ",
+      "date": "2026-02-10",
+      "priority": "alta",
+      "completed": true,
+      "id": 1,
+      "created_at": "2026-02-10 13:52:09"
+    }
+  ],
+  "events": [],
+  "notes": [],
+  "schedule": {},
+  "statistics": {
+    "total_tasks": 1,
+    "completed_tasks": 1,
+    "pending_tasks": 0,
+    "productivity": 100.0
+  }
+}

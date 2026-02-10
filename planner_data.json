@@ -1,0 +1,68 @@
+{
+    "chafoya16@gmail.com": {
+        "events": [],
+        "notes": [
+            {
+                "id": 1770757945413,
+                "content": "Debo de subir a clasrrom la pagina 40 de sociales al terminarla",
+                "date": "10/2/2026"
+            }
+        ],
+        "stats": {
+            "completed": 0,
+            "focus_hours": 0
+        },
+        "tasks": []
+    },
+    "10400114@clases.edu.sv": {
+        "tasks": [],
+        "events": [],
+        "notes": [],
+        "stats": {
+            "completed": 0,
+            "focus_hours": 0
+        }
+    },
+    "20257420@clases.edu.sv": {
+        "events": [],
+        "notes": [],
+        "stats": {
+            "completed": 0,
+            "focus_hours": 0
+        },
+        "tasks": [
+            {
+                "id": 1770759801950,
+                "subject": "lenguaje",
+                "title": "pag 75",
+                "date": "2026-02-12",
+                "priority": "low",
+                "completed": false
+            },
+            {
+                "id": 1770759893925,
+                "subject": "sociales",
+                "title": "pag 40",
+                "date": "2026-02-20",
+                "priority": "high",
+                "completed": false
+            },
+            {
+                "id": 1770759933113,
+                "subject": "MATEMATICAS",
+                "title": "PRACTICA1.3",
+                "date": "2026-02-26",
+                "priority": "medium",
+                "completed": false
+            },
+            {
+                "id": 1770759968650,
+                "subject": "MODULO",
+                "title": "REPORTE",
+                "date": "2026-02-13",
+                "priority": "high",
+                "completed": false
+            }
+        ]
+    }
+}
